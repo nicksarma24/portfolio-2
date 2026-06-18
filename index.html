@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nikhil Sharma — Software Engineer</title>
+  <meta name="description"
+    content="Software Engineer with ~2 years of experience building scalable backend systems, distributed applications, and production-grade software.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">NS.</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Available for Opportunities
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient">Nikhil Sharma</span>
+      </h1>
+      <p class="hero-subtitle typing-text"
+        data-text="Software Engineer crafting scalable backend systems, distributed applications & production-grade software.">
+        Software Engineer crafting scalable backend systems, distributed applications & production-grade software.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          Get In Touch
+        </a>
+        <a href="#experience" class="btn btn-outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9" />
+          </svg>
+          View My Work
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="section-label"><span class="line"></span> ABOUT ME</div>
+          <h2 class="section-title">Building Software<br>That Matters</h2>
+          <p class="section-desc" style="margin-bottom: 1.2rem;">
+            Software Engineer with ~2 years of experience specializing in distributed systems, transaction processing,
+            and real-time applications. Based in <strong style="color:var(--accent-3)">Hyderabad, India</strong>.
+          </p>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.8; margin-bottom: 0;">
+            From designing satellite ground station software at Dhruva Space to building enterprise-scale coding
+            platforms, I thrive on solving complex engineering challenges. I'm passionate about writing clean,
+            maintainable code and building systems that scale.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number" data-target="2">0</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="3">0</div>
+              <div class="stat-label">Companies</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="8.03">0</div>
+              <div class="stat-label">CGPA</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-image-wrap reveal">
+          <div class="about-image-card">
+            <span style="position:relative;z-index:1;filter:grayscale(0.2)">👨‍💻</span>
+            <div class="code-float top float-anim">
+              <span style="color:#a855f7">const</span> engineer = <span style="color:#06b6d4">"Nikhil"</span>;
+            </div>
+            <div class="code-float bottom float-anim-delay">
+              <span style="color:#22c55e">status:</span> <span style="color:#06b6d4">"building"</span> 🚀
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EXPERIENCE ═══ -->
+  <section id="experience" style="background: var(--bg-secondary);">
+    <div class="section-inner">
+      <div class="reveal">
+        <div class="section-label"><span class="line"></span> EXPERIENCE</div>
+        <h2 class="section-title">Where I've Worked</h2>
+        <p class="section-desc">A journey through building impactful software across diverse domains.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Dhruva Space -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <div class="timeline-role">Software Development Engineer 1</div>
+                <div class="timeline-company">Dhruva Space</div>
+              </div>
+              <span class="timeline-date">Dec 2025 — Present</span>
+            </div>
+            <ul>
+              <li>Led software development for the <strong>Netra project</strong> — primary software point of contact
+                for antenna motor control and satellite ground station operations.</li>
+              <li>Designed and implemented Python-based communication services for <strong>Modbus-enabled
+                  hardware</strong> systems.</li>
+              <li>Built a Redis and multithreading-based stop request mechanism achieving ~<strong>50ms response
+                  latency</strong> for real-time satellite operations.</li>
+              <li>Collaborated with cross-functional engineering teams to develop, test, and deploy
+                <strong>mission-critical software</strong> components.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- DoSelect -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <div class="timeline-role">Software Engineer (Contract)</div>
+                <div class="timeline-company">DoSelect — InfoEdge</div>
+              </div>
+              <span class="timeline-date">Feb 2025 — Nov 2025</span>
+            </div>
+            <ul>
+              <li>Designed and reviewed <strong>coding challenges</strong> utilized by enterprise clients for
+                large-scale technical hiring.</li>
+              <li>Migrated legacy applications across <strong>Java, React, JavaScript, and Node.js</strong> ecosystems,
+                improving maintainability.</li>
+              <li>Collaborated with engineering teams following <strong>SDLC best practices</strong> including code
+                reviews, testing, and deployment workflows.</li>
+              <li>Worked extensively with <strong>REST APIs</strong> and backend services to support platform
+                functionality and scalability.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Aera Technology -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <div class="timeline-role">Engineering Intern</div>
+                <div class="timeline-company">Aera Technology</div>
+              </div>
+              <span class="timeline-date">Jun 2024 — Nov 2024</span>
+            </div>
+            <ul>
+              <li>Maintained <strong>production stability</strong> across enterprise applications within the Sustaining
+                Engineering team.</li>
+              <li>Investigated and resolved production issues through detailed <strong>root-cause analysis</strong>
+                across frontend and backend systems.</li>
+              <li>Improved platform reliability by delivering fixes with <strong>minimal customer impact</strong>.</li>
+              <li>Collaborated with <strong>global teams</strong> to troubleshoot, monitor, and resolve software defects
+                in live environments.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="reveal">
+        <div class="section-label"><span class="line"></span> PROJECTS</div>
+        <h2 class="section-title">Things I've Built</h2>
+        <p class="section-desc">Personal projects showcasing my engineering skills.</p>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon">🏦</div>
+            <div class="project-links">
+              <a href="https://github.com/nicksarma24" title="GitHub" aria-label="GitHub link">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+              <a href="#" title="External Link" aria-label="External link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-name">Banking Ledger</h3>
+          <p class="project-desc">
+            A distributed banking ledger application focused on transaction consistency and reliability. Features
+            idempotency mechanisms to prevent duplicate transactions, APIs for transaction processing, account balance
+            management, and audit tracking. Built with principles of fault tolerance and data integrity.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Distributed Systems</span>
+            <span class="project-tag">Idempotency</span>
+            <span class="project-tag">REST APIs</span>
+            <span class="project-tag">Fault Tolerance</span>
+            <span class="project-tag">Transaction Processing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS ═══ -->
+  <section id="skills" style="background: var(--bg-secondary);">
+    <div class="section-inner">
+      <div class="reveal">
+        <div class="section-label"><span class="line"></span> SKILLS</div>
+        <h2 class="section-title">My Tech Stack</h2>
+        <p class="section-desc">Technologies and tools I use to bring ideas to life.</p>
+      </div>
+
+      <div class="skills-categories">
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">💻</div>
+            <h3 class="skill-cat-title">Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">TypeScript</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🌐</div>
+            <h3 class="skill-cat-title">Web & Frameworks</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express</span>
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">Kafka</span>
+            <span class="skill-tag">RabbitMQ</span>
+            <span class="skill-tag">Redis</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🗄️</div>
+            <h3 class="skill-cat-title">Databases & Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Git/GitHub</span>
+            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">REST APIs</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🤖</div>
+            <h3 class="skill-cat-title">AI & Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Prompt Engineering</span>
+            <span class="skill-tag">LLM-Assisted Dev</span>
+            <span class="skill-tag">RAG Fundamentals</span>
+            <span class="skill-tag">Cursor</span>
+            <span class="skill-tag">GitHub Copilot</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🏗️</div>
+            <h3 class="skill-cat-title">Architecture & CS</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">DSA</span>
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">Microservices</span>
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Distributed Systems</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🎓</div>
+            <h3 class="skill-cat-title">Education</h3>
+          </div>
+          <div class="skill-tags" style="flex-direction: column; gap: 4px;">
+            <span class="skill-tag" style="text-align:left; padding: 12px 16px;">
+              <strong style="color: var(--text-primary); display:block;">University of Mumbai</strong>
+              <span style="font-size: 0.78rem;">BE Computer Engineering — 8.03 CGPA — 2024</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact" class="contact-section">
+    <div class="section-inner">
+      <div class="reveal">
+        <div class="section-label"><span class="line"></span> CONTACT</div>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-desc">Have a project in mind or just want to connect? I'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <a href="mailto:nikkhil636@gmail.com" class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">nikkhil636@gmail.com</div>
+            </div>
+          </a>
+          <a href="tel:+919036246264" class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <div class="contact-label">Phone</div>
+              <div class="contact-value">+91-9036246264</div>
+            </div>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="contact-item">
+            <div class="contact-icon">💼</div>
+            <div>
+              <div class="contact-label">LinkedIn</div>
+              <div class="contact-value">Nikhil Sharma</div>
+            </div>
+          </a>
+          <a href="https://github.com" target="_blank" class="contact-item">
+            <div class="contact-icon">🐙</div>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <div class="contact-value">Nikhil Sharma</div>
+            </div>
+          </a>
+          <div class="contact-item" style="cursor:default;">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-label">Location</div>
+              <div class="contact-value">Hyderabad, India</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form"
+          onsubmit="event.preventDefault(); alert('Thanks for reaching out! I\'ll get back to you soon. 🚀');">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="john@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Hey Nikhil, I'd love to discuss..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <p>Designed & Built by <strong>Nikhil Sharma</strong> with <span class="heart">♥</span></p>
+    <p style="margin-top: 4px; font-size: 0.78rem;">© 2025. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
